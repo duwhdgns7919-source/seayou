@@ -54,7 +54,7 @@
 
 *자유게시판(위)을 통한 정보 공유 및 실시간 채팅(아래) 인터페이스 구현*
 
-🔍 기술적 도전 (Troubleshooting)
+## 🔍 기술적 도전 (Troubleshooting)
 
 1️⃣ Elasticsearch를 활용한 검색 성능 향상
 - **문제:** 데이터 양 증가에 따라 Oracle의 LIKE 검색 속도 저하 (2초 이상 소요)
