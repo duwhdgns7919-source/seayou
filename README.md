@@ -49,7 +49,8 @@ Data Tier: Oracle DB를 통한 정형 데이터 저장 및 Elasticsearch를 이�
 2️⃣ 데이터 시각화 및 서비스 모니터링 구축
 - **해결:** Kibana를 활용하여 실시간 검색 로그 분석 및 데이터 시각화 대시보드 구현
 - **성과:** 인기 검색어, 사용자 활동 패턴 분석을 통한 서비스 개선 포인트 도출
-<img width="1024" height="582" alt="image" src="https://github.com/user-attachments/assets/40c64145-4c16-4541-bf1e-3877004df508" />
+<img width="1591" height="809" alt="image" src="https://github.com/user-attachments/assets/ce296af1-df5d-4a20-a3c0-bcaee05bee01" />
+
 
   *사용자 활동 데이터 기반 실시간 시각화 대시보드*
 
