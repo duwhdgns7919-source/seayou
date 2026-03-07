@@ -2,6 +2,8 @@
 
 ### "사용자 맞춤형 해수욕장 정보 제공 및 지역 커뮤니티 플랫폼"
 
+
+
 ## 📅 프로젝트 개요
 
 * **개발 기간:** 2026.01.21 ~ 2026.02.06 (약 2주)
@@ -12,6 +14,8 @@
 <img width="576" height="324" alt="image" src="https://github.com/user-attachments/assets/4e7e3845-3c6d-4c13-b190-acb4f74f5da6" />
 
 *기획부터 설계, 구현 및 마무리까지의 2주간의 프로젝트 로드맵*
+
+
 
 ## 🛠 개발 환경 (Development Environment)
 
@@ -27,6 +31,8 @@
 * **Database:** Oracle
 * **Search Engine:** Elasticsearch, Kibana (데이터 분석 및 모니터링)
 
+  
+
 ## 🏗️ 시스템 아키텍처
 
 * **Web Tier:** JSP 기반의 사용자 인터페이스
@@ -34,6 +40,8 @@
 * **Application Tier:** Spring Boot 비즈니스 로직 처리
   
 * **Data Tier:** Oracle DB(정형 데이터 저장) 및 Elasticsearch(로그/검색 최적화)
+
+  
 
 ## ✨ 주요 기능
 
@@ -44,6 +52,8 @@
 | 📊 **데이터 모니터링** | Kibana를 통한 서비스 데이터 시각화 및 관리 |
 | 💬 **커뮤니티** | 사용자 간의 여행 경험 공유 및 정보 소통 |
 
+
+
 ## 💬 커뮤니티 및 사용자 소통 인터페이스
 
 * **자유게시판:** 사용자 간 여행 경험 공유, 사진 업로드 및 댓글 기능을 통해 정보 교류 활성화
@@ -53,6 +63,8 @@
 <img width="884" height="385" alt="image" src="https://github.com/user-attachments/assets/30132948-dc9f-4454-be42-328af92e1750" />
 
 *자유게시판(위)을 통한 정보 공유 및 실시간 채팅(아래) 인터페이스 구현*
+
+
 
 ## 🔍 기술적 도전 (Troubleshooting)
 
@@ -75,6 +87,8 @@
 3️⃣ JSP와 Spring Boot 간의 세션/데이터 처리 문제
 - **문제:** JSP 환경과 Spring Boot 컨트롤러 간 데이터 전송 시 세션 관리의 복잡성
 - **해결:** DTO를 통한 데이터 계층 분리 및 Spring Security로 인증 로직 안정화
+
+  
 
 ## 💡 프로젝트 회고
 
