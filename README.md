@@ -44,7 +44,7 @@ Data Tier: Oracle DB를 통한 정형 데이터 저장 및 Elasticsearch를 이�
 
 <img width="884" height="385" alt="image" src="https://github.com/user-attachments/assets/30132948-dc9f-4454-be42-328af92e1750" />
 
-*자유게시판(좌)을 통한 정보 공유 및 실시간 채팅(우) 인터페이스 구현*
+*자유게시판(위)을 통한 정보 공유 및 실시간 채팅(아래) 인터페이스 구현*
 
 🔍 기술적 도전 (Troubleshooting)
 
