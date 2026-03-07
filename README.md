@@ -68,7 +68,7 @@
 
 ## 🔍 기술적 도전 (Troubleshooting)
 
-1️⃣ Elasticsearch를 활용한 검색 성능 향상
+### 1️⃣ Elasticsearch를 활용한 검색 성능 향상
 - **문제:** 데이터 양 증가에 따라 Oracle의 LIKE 검색 속도 저하 (2초 이상 소요)
 - **해결:** Elasticsearch 도입으로 검색 성능 0.2초 이내 단축 및 역색인 구조 최적화
 - **결과:**
@@ -76,7 +76,7 @@
 
   *사용자 맞춤형 해수욕장 검색 결과 UI*
 
-2️⃣ 데이터 시각화 및 서비스 모니터링 구축
+### 2️⃣ 데이터 시각화 및 서비스 모니터링 구축
 - **해결:** Kibana를 활용하여 실시간 검색 로그 분석 및 데이터 시각화 대시보드 구현
 - **성과:** 인기 검색어, 사용자 활동 패턴 분석을 통한 서비스 개선 포인트 도출
 <img width="1591" height="809" alt="image" src="https://github.com/user-attachments/assets/ce296af1-df5d-4a20-a3c0-bcaee05bee01" />
@@ -84,7 +84,7 @@
 
   *사용자 활동 데이터 기반 실시간 시각화 대시보드*
 
-3️⃣ JSP와 Spring Boot 간의 세션/데이터 처리 문제
+### 3️⃣ JSP와 Spring Boot 간의 세션/데이터 처리 문제
 - **문제:** JSP 환경과 Spring Boot 컨트롤러 간 데이터 전송 시 세션 관리의 복잡성
 - **해결:** DTO를 통한 데이터 계층 분리 및 Spring Security로 인증 로직 안정화
 
