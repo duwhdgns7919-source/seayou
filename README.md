@@ -36,6 +36,16 @@ Data Tier: Oracle DB를 통한 정형 데이터 저장 및 Elasticsearch를 이�
 | 📊 **데이터 모니터링** | Kibana를 통한 서비스 데이터 시각화 및 관리 |
 | 💬 **커뮤니티** | 사용자 간의 여행 경험 공유 및 정보 소통 |
 
+#### 💬 커뮤니티 및 사용자 소통 인터페이스
+
+* **자유게시판:** 사용자 간 여행 경험 공유, 사진 업로드 및 댓글 기능을 통해 정보 교류 활성화
+* **실시간 소통(채팅):** 사용자들이 실시간으로 정보를 교환할 수 있는 채팅 환경 구축
+<img width="1024" height="432" alt="image" src="https://github.com/user-attachments/assets/9c39fdb4-a043-425e-8de2-b190e181c0cd" />
+
+<img width="884" height="385" alt="image" src="https://github.com/user-attachments/assets/30132948-dc9f-4454-be42-328af92e1750" />
+
+*자유게시판(좌)을 통한 정보 공유 및 실시간 채팅(우) 인터페이스 구현*
+
 🔍 기술적 도전 (Troubleshooting)
 
 1️⃣ Elasticsearch를 활용한 검색 성능 향상
