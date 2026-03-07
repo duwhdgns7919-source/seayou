@@ -14,30 +14,27 @@
 
 *기획부터 설계, 구현 및 마무리까지의 2주간의 프로젝트 로드맵*
 
-## 🛠 Tech Stack
+## 🛠 개발 환경 (Development Environment)
 
-Frontend
-Language: HTML5, CSS3, JavaScript
+### Frontend
+* **Language:** HTML5, CSS3, JavaScript
+* **Framework:** JSP
 
-Framework: JSP
+### Backend
+* **Framework:** Spring Boot
+* **Language:** Java
 
-Backend
-Framework: Spring Boot
-
-Language: Java
-
-Database & Search
-Database: Oracle
-
-Search Engine: Elasticsearch, Kibana (데이터 분석 및 모니터링)
+### Database & Search
+* **Database:** Oracle
+* **Search Engine:** Elasticsearch, Kibana (데이터 분석 및 모니터링)
 
 ## 🏗️ 시스템 아키텍처
 
-Web Tier: JSP 기반의 사용자 인터페이스
-
-Application Tier: Spring Boot 비즈니스 로직 처리
-
-Data Tier: Oracle DB를 통한 정형 데이터 저장 및 Elasticsearch를 이용한 로그/검색 최적화
+* **Web Tier:** JSP 기반의 사용자 인터페이스
+* 
+* **Application Tier:** Spring Boot 비즈니스 로직 처리
+* 
+* **Data Tier:** Oracle DB(정형 데이터 저장) 및 Elasticsearch(로그/검색 최적화)
 
 ## ✨ 주요 기능
 
