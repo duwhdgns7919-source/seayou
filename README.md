@@ -39,11 +39,20 @@ Data Tier: Oracle DB를 통한 정형 데이터 저장 및 Elasticsearch를 이�
 🔍 기술적 도전 (Troubleshooting)
 
 1️⃣ Elasticsearch를 활용한 검색 성능 향상
-문제: 데이터 양이 늘어나면서 Oracle의 기본적인 검색 기능만으로는 속도가 저하되는 이슈 발생
+- **문제:** 데이터 양 증가에 따라 Oracle의 LIKE 검색 속도 저하 (2초 이상 소요)
+- **해결:** Elasticsearch 도입으로 검색 성능 0.2초 이내 단축 및 역색인 구조 최적화
+- **결과:**
+<img width="1024" height="528" alt="image" src="https://github.com/user-attachments/assets/acd0b603-54b5-4dc6-8ec8-9c37e7fae666" />
 
-해결: 검색 엔진으로 Elasticsearch를 도입하여 대량의 텍스트 데이터에 대한 검색 성능을 대폭 개선하고, Kibana를 연동해 데이터 시각화 환경 구축
+  *사용자 맞춤형 해수욕장 검색 결과 UI*
 
-2️⃣ JSP와 Spring Boot 간의 세션/데이터 처리
-문제: JSP 환경에서 Spring Boot 컨트롤러와 데이터를 주고받을 때 세션 관리의 복잡성
+2️⃣ 데이터 시각화 및 서비스 모니터링 구축
+- **해결:** Kibana를 활용하여 실시간 검색 로그 분석 및 데이터 시각화 대시보드 구현
+- **성과:** 인기 검색어, 사용자 활동 패턴 분석을 통한 서비스 개선 포인트 도출
+<img width="1024" height="582" alt="image" src="https://github.com/user-attachments/assets/40c64145-4c16-4541-bf1e-3877004df508" />
 
-해결: DTO를 적절히 활용하여 데이터 전송 계층을 명확히 분리하고, Spring Security 등을 이용한 안정적인 인증 처리
+  *사용자 활동 데이터 기반 실시간 시각화 대시보드*
+
+3️⃣ JSP와 Spring Boot 간의 세션/데이터 처리 문제
+- **문제:** JSP 환경과 Spring Boot 컨트롤러 간 데이터 전송 시 세션 관리의 복잡성
+- **해결:** DTO를 통한 데이터 계층 분리 및 Spring Security로 인증 로직 안정화
