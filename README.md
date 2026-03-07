@@ -10,7 +10,7 @@
   
 * **참여 인원:** 4명
 
-### 🗓 프로젝트 일정
+## 🗓 프로젝트 일정
 <img width="576" height="324" alt="image" src="https://github.com/user-attachments/assets/4e7e3845-3c6d-4c13-b190-acb4f74f5da6" />
 
 *기획부터 설계, 구현 및 마무리까지의 2주간의 프로젝트 로드맵*
